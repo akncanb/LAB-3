@@ -73,7 +73,7 @@ void reverseQueue(Queue* q) {
 
     while (!isStackEmpty(&s)) {
         int sayi = pop(&s);
-        enqueue(q, sayi);
+        enqueue(q, sayi );
     }
     
     
